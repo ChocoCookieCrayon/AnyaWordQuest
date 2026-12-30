@@ -1,0 +1,10 @@
+{
+  "name": "アーニャの英語ゲーム",
+  "short_name": "英語ゲーム",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9ed",
+  "theme_color": "#fff4d6",
+  "description": "English spelling game for beginners."
+}
